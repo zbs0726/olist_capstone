@@ -120,3 +120,64 @@ structure so that relative paths resolve correctly.
 - Full-period exploratory analysis has already been conducted.
   Later internal evaluation will document this prior exposure.
 
+  ## Final Milestone 3 Analysis
+
+The final M3 analysis uses the merged 2016–2018 Olist dataset to model low-review risk and help managers prioritize completed-order segments for investigation.
+
+### Notebooks
+
+| Notebook | Purpose |
+| --- | --- |
+| `12_final_full_dataset_modeling.ipynb` | Define the analysis cohort, create customer-grouped train/test splits, tune logistic regression, and evaluate model performance. |
+| `13_final_decision_integration.ipynb` | Combine segment volume, observed low-review rates, uncertainty, and investigation capacity to demonstrate investigate/defer decisions. |
+| `14_historical_replay_supplement.ipynb` | Run a separate historical comparison using training records available before June 1, 2018. |
+
+### Data and Setup
+
+The primary input is the original merged dataset containing 99,441 orders and 77 columns. Place it at:
+
+`data/olist_orders_merged.csv`
+
+The historical supplement also requires:
+
+`data/raw/olist_order_reviews_dataset.csv`
+
+The source dataset is available from [Olist on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Input file identifiers are recorded in `input_manifest.json`.
+
+Install the dependencies from the project root:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Execution Order
+
+1. Run notebook 12 from top to bottom.
+2. Run notebook 13 after notebook 12 has generated its outputs.
+3. Run notebook 14 separately for the supplementary historical comparison.
+
+The primary analysis contains 95,821 eligible orders: 76,657 training orders and 19,164 test orders. Customers do not overlap between training and test sets. Hyperparameter tuning uses five customer-grouped folds within training.
+
+
+### Main Results
+
+| Held-out test metric | Constant-risk baseline | Logistic regression |
+| --- | ---: | ---: |
+| Brier score | 0.111655 | 0.091705 |
+| Average precision | 0.1281 | 0.4259 |
+| ROC AUC | 0.5000 | 0.7449 |
+
+Logistic regression reduces test Brier score by approximately 17.9% relative to the constant-risk baseline.
+
+### Output Locations
+
+- `outputs/final_m3/`: final M3 model results, tables, figures, predictions, and configuration files.
+- `outputs/final_m3/decision/`: investigation priorities and supporting segment evidence.
+- `outputs/final_m3/historical_replay/`: supplementary historical comparison.
+- `scripts/`: supporting audit and validation scripts.
+- `documents/`: accompanying project documents.
+
+Other folders under `outputs/` contain results from earlier project stages and are retained for reference.
+
+The decision demonstration prioritizes human investigation of completed-order segments. Its excess low-review counts describe where problems concentrate; they are not estimates of reviews prevented by an intervention.
+
