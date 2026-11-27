@@ -1,0 +1,16 @@
+{
+  "primary_input": {
+    "file": "data/olist_orders_merged.csv",
+    "original_attachment_name": "olist_orders_merged(1).csv",
+    "rows": 99441,
+    "columns": 77,
+    "sha256": "2cc09161c901daf2f91363bd71c1c27d3d7d1753eae22e1bd777afbc9d665adc",
+    "role": "Original supplied merged input, preserved byte-for-byte; no new merge."
+  },
+  "supplementary_review_input": {
+    "file": "data/raw/olist_order_reviews_dataset.csv",
+    "sha256": "012b61c7593e34f51fa614efdf802b9c7056ce6aae5307ddb93236e7cfc797d7",
+    "role": "Review-definition audit and supplementary historical-availability reconstruction only."
+  },
+  "upstream_release_or_download_date": "Unverified; local file identity is documented without asserting an immutable upstream release."
+}

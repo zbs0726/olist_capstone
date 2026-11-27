@@ -1,6 +1,9 @@
-numpy==2.3.3
-pandas==2.3.2
-matplotlib==3.10.6
-ipython==9.1.0
-ipykernel==6.29.5
-nbformat==5.10.4
+# Tested with Python 3.12.14
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+threadpoolctl==3.6.0
+matplotlib==3.10.8
+ipython==9.16.1
+joblib==1.5.3
