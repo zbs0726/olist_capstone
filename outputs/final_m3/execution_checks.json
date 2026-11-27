@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "input_sha256": "2cc09161c901daf2f91363bd71c1c27d3d7d1753eae22e1bd777afbc9d665adc",
+  "all_years_retained": [
+    2016,
+    2017,
+    2018
+  ],
+  "train_orders": 76657,
+  "test_orders": 19164,
+  "customer_overlap": 0,
+  "order_overlap": 0,
+  "inner_CV_fits": 70,
+  "all_CV_fits_converged": true,
+  "selected_configuration": {
+    "C": 1000.0,
+    "class_weight": null,
+    "penalty": "L2",
+    "solver": "lbfgs",
+    "cv_pooled_brier": 0.09202681460226986,
+    "configuration": "C=1000;weight=None",
+    "primary_inputs": [
+      "early_days",
+      "late_days",
+      "item_count",
+      "multiple_sellers",
+      "promised_duration"
+    ]
+  },
+  "threshold": 0.24,
+  "scope": "Training-only fitting/tuning checked; historical exploratory work informs feature specification, so no external feature-discovery confirmation is claimed."
+}

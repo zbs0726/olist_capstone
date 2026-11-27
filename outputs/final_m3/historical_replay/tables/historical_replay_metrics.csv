@@ -1,0 +1,3 @@
+model,training_orders,evaluation_orders,training_latest_delivery,training_latest_review,historical_C,historical_class_weight,brier,AP,ROC_AUC
+constant,74550,18519,2018-05-31 16:40:52,2018-05-31 23:55:20,1000.0,none,0.08915920313297988,0.097251471461742,0.5
+logistic,74550,18519,2018-05-31 16:40:52,2018-05-31 23:55:20,1000.0,none,0.08125847573836678,0.2560072963820354,0.6607592590390724

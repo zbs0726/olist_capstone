@@ -1,0 +1,9 @@
+table,field,source_rows,missing,zero,negative
+products,product_weight_g,32951,2,4,0
+products,product_length_cm,32951,2,0,0
+products,product_height_cm,32951,2,0,0
+products,product_width_cm,32951,2,0,0
+payments,payment_installments,103886,0,2,0
+payments,payment_value,103886,0,9,0
+items,price,112650,0,0,0
+items,freight_value,112650,0,383,0

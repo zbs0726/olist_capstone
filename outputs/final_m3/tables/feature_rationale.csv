@@ -1,0 +1,5 @@
+source,terms,rationale,guard
+delivery_delay_days,early_days and late_days,Promise adherence and potentially different associations for early and late delivery.,Final delivery information is used for retrospective completed-order analysis.
+item_count,item_count,"Order complexity and opportunities for item-level problems, distinct from coordination across sellers.",Keep one outcome per order rather than repeating the outcome for each item.
+seller_count,multiple_sellers,Coordination across independent sellers beyond the number of items in an order.,Seller IDs support dependence diagnostics; they are not model inputs.
+promised_delivery_duration_days,promised_duration,"The original service window and waiting context, distinguishing different promises at the same delay.",Associations may also reflect geography or route context; they do not identify intervention effects.

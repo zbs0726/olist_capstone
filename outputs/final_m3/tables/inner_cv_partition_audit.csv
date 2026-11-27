@@ -1,0 +1,6 @@
+fold,fit_orders,validation_orders,fit_low_reviews,validation_low_reviews,fit_customer_groups,validation_customer_groups,customer_overlap
+1,61325,15332,7853,1963,59350,14844,0
+2,61326,15331,7853,1963,59360,14834,0
+3,61326,15331,7853,1963,59361,14833,0
+4,61325,15332,7852,1964,59357,14837,0
+5,61326,15331,7853,1963,59348,14846,0

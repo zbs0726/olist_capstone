@@ -1,0 +1,7 @@
+partition,purchase_year,orders,low_reviews
+test,2016,60,9
+test,2017,8601,1079
+test,2018,10503,1366
+train,2016,204,35
+train,2017,34497,4135
+train,2018,41956,5646

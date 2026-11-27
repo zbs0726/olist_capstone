@@ -1,0 +1,19 @@
+{
+  "population": "fixed test orders, retrospective after their recorded outcomes are available",
+  "capacity": 2,
+  "assumed_effort_each": 1,
+  "minimum_orders": 100,
+  "minimum_seller_components": 20,
+  "minimum_supported_month_orders": 20,
+  "minimum_supported_months": 3,
+  "stability_rule": "positive excess observed risk in every month with at least 20 segment orders",
+  "calibration_gap_tolerance": 0.05,
+  "bootstrap_replicates": 2000,
+  "seed": 2026,
+  "shrinkage_strengths": [
+    10,
+    20,
+    50
+  ],
+  "effects_and_costs": "not observed; no claimed net business value"
+}

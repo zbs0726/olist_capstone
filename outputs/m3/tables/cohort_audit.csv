@@ -1,0 +1,8 @@
+population,orders
+All original orders,99441
+Delivered orders,96478
+All orders with valid selected review,98673
+Delivered with valid selected review (M2 starting cohort),95832
+Starting cohort with known delivery and review submission,95824
+Primary M3 cohort after timestamp ordering rules,95821
+Primary cohort with selected review on or after delivery,91171

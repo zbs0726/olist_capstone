@@ -1,0 +1,11 @@
+{
+  "role": "supplementary historical check, not primary model selection",
+  "cutoff": "2018-06-01",
+  "hyperparameter_selection": "three customer-grouped folds entirely within historical training",
+  "raw_review_sha256": "012b61c7593e34f51fa614efdf802b9c7056ce6aae5307ddb93236e7cfc797d7",
+  "training_orders": 74550,
+  "evaluation_orders": 18519,
+  "C": 1000.0,
+  "class_weight": "none",
+  "point_in_time_training_assertions_passed": true
+}

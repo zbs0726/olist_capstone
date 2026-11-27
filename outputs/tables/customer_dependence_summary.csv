@@ -1,0 +1,5 @@
+metric,value
+Distinct customers,92755
+Customers with multiple eligible orders,2764
+Orders belonging to repeated customers,5841
+Maximum eligible orders per customer,15

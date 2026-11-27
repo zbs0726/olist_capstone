@@ -1,0 +1,6 @@
+measurement,all_orders_negative,cohort_negative,cohort_observed
+approval_duration_days,0,0,95818
+seller_handling_duration_days,1359,1343,95816
+carrier_delivery_duration_days,23,23,95823
+total_delivery_duration_days,0,0,95824
+promised_delivery_duration_days,0,0,95832

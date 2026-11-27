@@ -1,0 +1,5 @@
+review_cohort,delivery_group,order_count,dissatisfied_orders,dissatisfaction_rate_pct
+All selected reviews,On time or early,89443,8289,9.267354628087162
+All selected reviews,Late,6381,3983,62.419683435198245
+Reviews answered on or after delivery,On time or early,89263,8258,9.25131353416309
+Reviews answered on or after delivery,Late,1908,371,19.444444444444443

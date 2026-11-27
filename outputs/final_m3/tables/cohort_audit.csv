@@ -1,0 +1,7 @@
+population,orders
+All merged orders,99441
+Delivered orders,96478
+Delivered with valid selected review,95832
+Known delivery and review timestamps,95824
+Primary complete/reviewed cohort with ordered timestamps,95821
+Primary reviewed on or after delivery,91171

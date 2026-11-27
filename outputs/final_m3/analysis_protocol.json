@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-18T22:23:26.265332+00:00",
+  "input_sha256": "2cc09161c901daf2f91363bd71c1c27d3d7d1753eae22e1bd777afbc9d665adc",
+  "input_rows": 99441,
+  "input_columns": 77,
+  "eligible_rows": 95821,
+  "outcome": "latest valid selected review 1-2 vs 3-5, as supplied in merged file",
+  "features": [
+    "delivery_delay_days",
+    "item_count",
+    "multiple_sellers",
+    "promised_delivery_duration_days"
+  ],
+  "primary_representation": "separate early and late delay terms; item_count; multiple_sellers; promised_duration",
+  "outer_split": "first fold of StratifiedGroupKFold(n_splits=5,shuffle=True,random_state=42), grouped by customer_unique_id",
+  "inner_CV": "StratifiedGroupKFold(n_splits=5,shuffle=True,random_state=43), training customers only",
+  "C_grid": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "class_weight_grid": [
+    null,
+    "balanced"
+  ],
+  "penalty": "L2 fixed",
+  "solver": "lbfgs fixed",
+  "fit_intercept": true,
+  "max_iter": 2000,
+  "tol": 1e-06,
+  "selection_objective": "pooled out-of-fold Brier, then unweighted before balanced, then smaller C for exact ties",
+  "threshold_rule": "maximize training OOF F1 on 0.05..0.95 in steps of 0.01; larger threshold breaks exact ties",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 2026,
+  "scope": "internal customer-disjoint historical snapshot holdout; no future-time, unseen-seller or causal-effect claim"
+}

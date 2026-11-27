@@ -1,0 +1,26 @@
+measurement,unit,order_id,customer_state,item_count,seller_count,review_score_latest,measurement_value
+Total item value,BRL,03caa2c082116e1d31e67e9ae3700499,RJ,8.0,1.0,1.0,13440.0
+Total item value,BRL,736e1922ae60d0d6a89247b851902527,ES,4.0,1.0,1.0,7160.0
+Total item value,BRL,0812eb902a67711a1cb742b3cdaa65ae,MS,1.0,1.0,5.0,6735.0
+Total item value,BRL,f5136e38d1a14a4dbd87dff67da82701,SP,1.0,1.0,5.0,6499.0
+Total item value,BRL,2cc9089445046817a7539d90805e6e5a,MG,6.0,1.0,1.0,5934.6
+Total freight charges,BRL,cf4659487be50c0c317cff3564c4a840,PB,6.0,1.0,5.0,1794.9600000000005
+Total freight charges,BRL,2455cbeb73fd04b170ca2504662f95ce,PR,6.0,1.0,1.0,1002.29
+Total freight charges,BRL,cfed507ac357129f750f05a0d7d71b15,MA,3.0,1.0,1.0,711.33
+Total freight charges,BRL,71dab1155600756af6de79de92e712e3,BA,11.0,1.0,3.0,626.64
+Total freight charges,BRL,17784b9fbb37fb0bdc230d8ed6f6b355,BA,6.0,1.0,1.0,502.98
+Freight-to-item-value ratio,Ratio,3ee6513ae7ea23bdfab5b9ab60bffcb5,SP,1.0,1.0,4.0,21.447058823529417
+Freight-to-item-value ratio,Ratio,6e864b3f0ec71031117ad4cf46b7f2a1,RJ,1.0,1.0,5.0,21.447058823529417
+Freight-to-item-value ratio,Ratio,7c92284adbec8033d160303d83065dbf,RS,3.0,1.0,3.0,5.957516339869281
+Freight-to-item-value ratio,Ratio,b2d30dfaf7114de8ab3f737d062032fe,BA,1.0,1.0,5.0,5.739495798319327
+Freight-to-item-value ratio,Ratio,21fb84496c034392ca2aafe7f7919a3f,PE,1.0,1.0,1.0,5.422031473533619
+Total delivery duration,Days,1b3190b2dfa9d789e1f14c05b647a14a,RJ,1.0,1.0,2.0,208.35175925925927
+Total delivery duration,Days,440d0d17af552815d15a9e41abe49359,PA,1.0,1.0,1.0,195.6340162037037
+Total delivery duration,Days,2fb597c2f772eca01b1f5c561bf6cc7b,PI,1.0,1.0,4.0,194.8501736111111
+Total delivery duration,Days,285ab9426d6982034523a855f55a885e,SE,1.0,1.0,1.0,194.63361111111112
+Total delivery duration,Days,0f4519c5f1c541ddec9f21b3bddd533a,PI,1.0,1.0,4.0,194.04958333333337
+Mean customer-seller distance,km,8ad3f1d0f96992e43566c4c82c9f6c58,PR,1.0,1.0,5.0,8677.910924606287
+Mean customer-seller distance,km,acdbc7396e191931c263db11af241d62,PA,1.0,1.0,5.0,4946.140615711397
+Mean customer-seller distance,km,4d5abe7999d76d1fb6237d3677706af0,PA,1.0,1.0,1.0,4946.140615711397
+Mean customer-seller distance,km,897ec6416d50126a9061626f0fc2d658,BA,1.0,1.0,1.0,4791.652897609496
+Mean customer-seller distance,km,4f1583d080fe1eec5e509335d79b17c6,ES,1.0,1.0,5.0,3710.425298360119

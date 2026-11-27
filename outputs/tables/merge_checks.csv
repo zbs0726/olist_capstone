@@ -1,0 +1,12 @@
+join,left_rows,output_rows,unmatched_left_rows
+Customer ZIP to coordinates,99441,99441,278
+Seller ZIP to coordinates,3095,3095,7
+Items to seller information,112650,112650,0
+Item locations to order customer,112650,112650,0
+Item locations to customer coordinates,112650,112650,0
+Orders to customers,99441,99441,0
+Order item summaries,99441,99441,775
+Order payment summaries,99441,99441,1
+Order review summaries,99441,99441,768
+Order seller locations,99441,99441,775
+Order distance summaries,99441,99441,775

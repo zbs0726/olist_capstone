@@ -1,0 +1,4 @@
+entity,distinct_entities,entities_with_multiple_orders,maximum_orders_per_entity
+Customer,92755,2764,15
+Seller,2965,2431,1805
+Product,32072,13025,448

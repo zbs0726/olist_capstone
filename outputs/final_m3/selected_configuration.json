@@ -1,0 +1,15 @@
+{
+  "C": 1000.0,
+  "class_weight": null,
+  "penalty": "L2",
+  "solver": "lbfgs",
+  "cv_pooled_brier": 0.09202681460226986,
+  "configuration": "C=1000;weight=None",
+  "primary_inputs": [
+    "early_days",
+    "late_days",
+    "item_count",
+    "multiple_sellers",
+    "promised_duration"
+  ]
+}

@@ -1,0 +1,8 @@
+relationship,join_key,child_rows,missing_child_key_rows,unmatched_nonmissing_key_rows,unmatched_distinct_keys
+orders → customers,customer_id,99441,0,0,0
+items → orders,order_id,112650,0,0,0
+payments → orders,order_id,103886,0,0,0
+reviews → orders,order_id,99224,0,0,0
+items → products,product_id,112650,0,0,0
+items → sellers,seller_id,112650,0,0,0
+products → category_translation,product_category_name,32951,610,13,2

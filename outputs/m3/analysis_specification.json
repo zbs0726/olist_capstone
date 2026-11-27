@@ -1,0 +1,52 @@
+{
+  "stage": "development selection only; June-August not evaluated",
+  "primary_review_rule": "latest valid submitted review available before cutoff; latest snapshot review for evaluation",
+  "cohort_rule": "delivered, known delivery and review submission, both on or after purchase",
+  "features": [
+    "delivery_delay_days",
+    "item_count",
+    "multiple_sellers",
+    "freight_to_items_value_ratio"
+  ],
+  "preprocessing": [
+    "training median imputation",
+    "training standardization"
+  ],
+  "model": "L2 logistic regression",
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selected_C": 10.0,
+  "selection_metric": "pooled January-May 2018 development Brier score",
+  "development_months": [
+    "2018-01",
+    "2018-02",
+    "2018-03",
+    "2018-04",
+    "2018-05"
+  ],
+  "reserved_months": [
+    "2018-06",
+    "2018-07",
+    "2018-08"
+  ],
+  "merged_sha256": "d0298c4c5b827ec17fea914cc98a76b9d6ac260d7dd1909c60ca4fe2bd993405",
+  "versions": {
+    "numpy": "2.3.3",
+    "pandas": "2.3.2",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.7.2",
+    "threadpoolctl": "3.5.0"
+  },
+  "limitations": [
+    "unknown extraction date and follow-up completeness",
+    "timestamps proxy data availability",
+    "no entity-disjoint generalization claim",
+    "dependence-aware uncertainty pending",
+    "full-period EDA preceded model evaluation",
+    "not an early-warning or causal model"
+  ]
+}

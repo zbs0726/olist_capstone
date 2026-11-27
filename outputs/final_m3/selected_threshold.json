@@ -1,0 +1,4 @@
+{
+  "threshold": 0.24,
+  "objective": "training OOF F1; not an operational-cost optimum"
+}

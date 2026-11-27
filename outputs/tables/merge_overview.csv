@@ -1,0 +1,9 @@
+metric,value
+Total orders,99441
+Unique order IDs,99441
+Delivered orders,96478
+Orders with review records,98673
+Preliminary delivered-and-reviewed orders,95832
+Low reviews in preliminary cohort,12273
+Orders flagged for negative durations,1382
+Orders reviewed before recorded delivery,4654

@@ -1,0 +1,5 @@
+check,count
+Original geographic rows,1000163
+Rows with missing coordinates,0
+Nonmissing rows outside global bounds,0
+Globally valid rows outside rough Brazil bounds,42

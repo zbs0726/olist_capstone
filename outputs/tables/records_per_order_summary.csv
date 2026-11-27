@@ -1,0 +1,4 @@
+child_table,orders_with_no_records,orders_with_one_record,orders_with_multiple_records,maximum_records_per_order
+items,775,88863,9803,21
+payments,1,96479,2961,29
+reviews,768,98126,547,3

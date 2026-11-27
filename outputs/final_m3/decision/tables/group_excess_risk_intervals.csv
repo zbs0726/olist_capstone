@@ -1,0 +1,9 @@
+segment,grouping,clusters,segment_clusters,valid_replicates,lower_95,upper_95
+Single seller; delay below 4 days,seller_component,1792,1756,2000,-0.04075362734549044,-0.03290712597407626
+Multiple sellers; delay below 4 days,seller_component,1792,71,2000,0.17132260556741363,0.36506524220724584
+Single seller; delay at least 4 days,seller_component,1792,392,2000,0.5976457040656095,0.6444118702866345
+Multiple sellers; delay at least 4 days,seller_component,1792,2,1750,-0.13379356667994297,0.8803809826824912
+Single seller; delay below 4 days,purchase_week,89,89,2000,-0.04616334617206584,-0.028990131555642295
+Multiple sellers; delay below 4 days,purchase_week,89,66,2000,0.2226891052770613,0.37172335268889395
+Single seller; delay at least 4 days,purchase_week,89,82,2000,0.5883355921718694,0.6443310520757756
+Multiple sellers; delay at least 4 days,purchase_week,89,2,1734,-0.13365724908657725,0.8776973843759052
