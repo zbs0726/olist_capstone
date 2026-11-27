@@ -11,6 +11,8 @@ investigation or pilot testing. It does not estimate causal intervention
 effects or provide early-warning predictions at order placement.
 
 ## Milestone 2 Scope
+This section records the project status at Milestone 2.
+The completed Milestone 3 workflow and results are documented below.
 
 The current notebooks document:
 
@@ -119,6 +121,8 @@ structure so that relative paths resolve correctly.
 - Exploratory associations do not establish causal effects.
 - Full-period exploratory analysis has already been conducted.
   Later internal evaluation will document this prior exposure.
+
+  
 
   ## Final Milestone 3 Analysis
 
